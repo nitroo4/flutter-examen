@@ -1,0 +1,49 @@
+name: tontine_mobile
+description: Application mobile de gestion des tontines (Membres, Cotisations, Calendrier, Contributions, Retards, Historique).
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+  # Etat de l'application
+  provider: ^6.1.2
+
+  # Réseau / API
+  http: ^1.2.1
+  dio: ^5.4.3+1
+
+  # Stockage local (token JWT, cache)
+  shared_preferences: ^2.2.3
+  flutter_secure_storage: ^9.2.2
+
+  # UI / UX
+  intl: ^0.20.2
+  fl_chart: ^0.68.0
+  table_calendar: ^3.1.2
+  flutter_slidable: ^3.1.1
+  shimmer: ^3.0.0
+  google_fonts: ^6.2.1
+
+  # Navigation
+  go_router: ^14.2.0
+
+  # Formulaires
+  flutter_form_builder: ^10.3.0+2
+  form_builder_validators: ^11.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - .env
